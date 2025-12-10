@@ -9,6 +9,13 @@
 		},
 		{
 			"key": "_inicio_nombre" , "value" : "Start Charlie"
+		},
+		{
+			"key": "_stats" , "value" : "El player {0} have achieved {1} points"
+		}
+		,
+		{
+			"key": "_info" , "value" : "El player ##name## have achieved ##points## points"
 		}
 	]	
 }

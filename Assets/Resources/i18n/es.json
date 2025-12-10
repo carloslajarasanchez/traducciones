@@ -6,6 +6,12 @@
 		},
 		{
 			"key": "_inicio_nombre" , "value" : "Inicio Carlos"
+		},
+		{
+			"key": "_stats" , "value" : "El jugador {0} ha conseguido {1} puntos"
+		},
+		{
+			"key": "_info" , "value" : "El jugador ##name## ha conseguido ##points## puntos"
 		}
 	]	
 }

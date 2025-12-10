@@ -263,7 +263,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db3b7890f2866dc4a8b4144b89907576, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _key: _inicio
+  _key: _info
 --- !u!222 &240474648
 CanvasRenderer:
   m_ObjectHideFlags: 0
